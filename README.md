@@ -86,6 +86,8 @@ When editing, Enter keeps the current value, shown in brackets.
 
 ## How it is built
 
+![Architecture: ConsoleMenu, the services, DataStorageService and ums-data.json, with the data hierarchy and the pass and class rules](evidence/screenshots/university-management-system-diagram.png)
+
 ```mermaid
 flowchart LR
     P["Program.cs"] --> M["ConsoleMenu<br/>menus, prompts, reports"]
