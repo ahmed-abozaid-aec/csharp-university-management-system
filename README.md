@@ -13,6 +13,8 @@ A .NET 8 console app that manages a university (colleges, departments, students 
 
 *The same demo as a [28-second video](evidence/demo/university-management-system-demo.mp4).*
 
+**[▶ Watch the 3-minute walkthrough on YouTube](https://youtu.be/pfasdVWcBSA)** (2:56, 4K, silent, with on-screen notes): menus, input checks, reports and ranking, mark scaling and a safe delete.
+
 ## The problem
 
 The assignment: model a university as real objects, a university with colleges, departments, students and subjects, and let a user build and change that structure, record grades and get evaluation reports. Items can also exist on their own before they are placed (a new college not yet part of the university, a student not yet in a department), and the reports must stay correct when things move.
