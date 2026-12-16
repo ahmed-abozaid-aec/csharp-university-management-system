@@ -114,9 +114,7 @@ flowchart LR
 
 - Console only: one user, no login. The data is one JSON file, written again after every change and on Exit; an error while saving is not caught.
 - Pass or fail uses the 50 % average only. A subject's own pass degree is stored and shown but not used.
-- Lowering a subject's maximum cuts the existing marks to the new maximum (88/100 becomes 50/50) instead of scaling them.
 - Email is free text, with no format check.
-- Cancelling a student delete prints no message.
 - The data file is found three folders above the program (the build layout); the real path is printed at start.
 - No automated test project.
 
