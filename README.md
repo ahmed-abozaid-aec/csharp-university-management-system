@@ -11,7 +11,7 @@ A .NET 8 console app that manages a university (colleges, departments, students 
 
 ![The university report at 70 % (class C), the college ranking A to E, then a student with no grades is assigned and the report drops to 68.63 % (class D)](evidence/screenshots/university-management-system-demo.gif)
 
-*The same demo as a [28-second video](evidence/demo/university-management-system-demo.mp4).*
+*The same demo as a [28-second video](evidence/demo/university-management-system-demo.mp4). Case study: [portfolio page](https://ahmed-abozaid-aec.github.io/university-management-system/).*
 
 **[▶ Watch the 3-minute walkthrough on YouTube](https://youtu.be/pfasdVWcBSA)** (2:56, 4K, silent, with on-screen notes): menus, input checks, reports and ranking, mark scaling and a safe delete.
 
@@ -122,4 +122,4 @@ flowchart LR
 
 ---
 
-[Ahmed Abozaid](https://github.com/ahmed20abozaid24-sudo) · BIM Developer · [Portfolio](https://ahmed20abozaid24-sudo.github.io/) · Project documentation only. Source code is not included.
+[Ahmed Abozaid](https://github.com/ahmed-abozaid-aec) · BIM Developer · [Portfolio](https://ahmed-abozaid-aec.github.io/) · Project documentation only. Source code is not included.
