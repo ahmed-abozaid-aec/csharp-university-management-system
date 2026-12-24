@@ -11,9 +11,11 @@ A .NET 8 console app that manages a university (colleges, departments, students 
 
 ![The university report at 70 % (class C), the college ranking A to E, then a student with no grades is assigned and the report drops to 68.63 % (class D)](evidence/screenshots/university-management-system-demo.gif)
 
-*The same demo as a [28-second video](evidence/demo/university-management-system-demo.mp4). Case study: [portfolio page](https://ahmed-abozaid-aec.github.io/university-management-system/).*
+**[▶ Watch the 3-minute walkthrough on YouTube](https://youtu.be/pfasdVWcBSA)**: menus, input checks, reports and ranking, mark scaling and a safe delete.
 
-**[▶ Watch the 3-minute walkthrough on YouTube](https://youtu.be/pfasdVWcBSA)** (2:56, 4K, silent, with on-screen notes): menus, input checks, reports and ranking, mark scaling and a safe delete.
+**[Read the full case study](https://ahmed-abozaid-aec.github.io/university-management-system/)** on the portfolio website.
+
+*Short version: [28-second demo clip](evidence/demo/university-management-system-demo.mp4).*
 
 ## The problem
 
